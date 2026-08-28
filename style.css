@@ -1,0 +1,232 @@
+ * {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    padding: 10px;
+    font-family: Arial, sans-serif;
+    background: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+
+    .container {
+    width: 100%;
+    max-width: 540px;
+    background: #f7f7f7;
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.3);
+}
+
+.header {
+    text-align: center;
+    padding: 20px 15px 23px;
+    color:White;
+    background-color: hsl(310, 86%, 61%);
+}
+
+
+.header h1 {
+    margin: 0;
+    font-size: 30px;
+    color: white;
+}
+
+.header p {
+    margin: 5px 0 0;
+    font-size: 11px;
+    color: #000;
+}
+
+    .form-container {
+    padding: 28px 25px 25px;
+}
+
+.section-title {
+    color:White;
+    background-color: hsl(310, 88%, 66%);
+    font-size: 13px;
+    font-weight: bold;
+    padding-bottom: 7px;
+    padding-left: 10px;
+    padding-top: 7px;
+    margin-top: 8px;
+    margin-bottom: 12px;
+    border-bottom: 1px solid #e2e2e2;
+    border-radius: 5px;
+}
+
+.form-row {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 12px;
+}
+
+    .form-group {
+        margin-bottom: 12px;
+    }
+
+    label {
+        display: block;
+        font-size: 13px;
+        color: #333;
+        margin-bottom: 5px;
+    }
+    
+.radio-group {
+    display: flex;
+    gap: 25px;
+    flex-wrap: wrap;
+    padding: 10px 0;
+}
+
+.radio-group input[type="radio"] {
+    width: 14px;
+    height: 14px;
+    margin: 0;
+    accent-color: #007bff;
+}
+
+.checkbox-group {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 8px 15px;
+    padding: 10px;
+    border: 1px solid #d9dee3;
+    border-radius: 7px;
+    background: #fafbfc;
+}
+
+.checkbox-option {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+}
+
+.checkbox-option input[type="checkbox"] {
+    width: 13px;
+    height: 13px;
+    margin: 0;
+    accent-color: #dc0000;
+}
+
+.checkbox-option label {
+    display: inline;
+    margin: 0;
+    font-size: 11px;
+    color: #333;
+    cursor: pointer;
+}
+
+
+    input,
+    select,
+    textarea {
+        width: 100%;
+        border: 1px solid #d9dee3;
+        border-radius: 7px;
+        background: #fafbfc;
+        padding: 5px 20px;
+        font-size: 13px;
+        font-family: Arial, sans-serif;
+        outline: none;
+    }
+
+    input,
+    select {
+        height: 28px;
+    }
+
+    textarea {
+        height: 48px;
+        resize: vertical;
+    }
+
+    input:focus,
+    select:focus,
+    textarea:focus {
+        border-color: #c00000;
+    }
+
+    input::placeholder,
+    textarea::placeholder {
+        color: #7d8790;
+    }
+
+    .terms {
+        display: flex;
+        align-items: center;
+        gap: 5px;
+        margin-top: 13px;
+        margin-bottom: 12px;
+    }
+
+    .terms input {
+        width: 11px;
+        height: 11px;
+        margin: 0;
+    }
+
+    .terms span {
+        font-size: 8px;
+        color: #777;
+    }
+
+
+    button {
+        width: 50%;
+        padding: 10px;
+        margin-top: 8px;
+        border: none;
+        border-radius: 5px;
+        color: white;
+        font-size: 14px;
+        cursor: pointer;
+    }
+
+    .register-btn {
+        background-color: #28a745;
+        color: white;
+    }
+
+    .reset-btn {
+        background-color: #dc3545;
+        color: white;
+    }
+    .reset-btn:hover {
+        background-color: #c82333;
+    }
+    .register-btn:hover {
+        background-color: #218838;
+    }
+    .reset-btn:active {
+        background-color: #c82333;
+        box-shadow: 0 5px #666;
+        transform: translateY(4px);
+    }
+    .register-btn:active {
+        background-color: #218838;
+        box-shadow: 0 5px #666;
+        transform: translateY(4px);
+    }
+
+    @media (max-width: 500px) {
+
+    .registration-container {
+        max-width: 100%;
+    }
+
+    .form-row {
+        grid-template-columns: 1fr;
+        gap: 0;
+    }
+
+    .form-container {
+        padding: 25px 20px;
+    }
+}
+ 

@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>User Information System</title>
+</head>
+<body>
+    <div class="container">
+
+    <div class="header">
+        <h1>User Information System</h1>
+            <p class="subtitle">Please complete the form below</p>
+        </div>
+     
+    <div class="form-container">
+    <form action="process.php" method="post">
+        
+    <div class="section-title">
+        Personal Information
+    </div>
+
+     <div class="form-row">
+        <div class="form-group">
+            <label>Full Name:</label>
+            <input type="text" name="fullName" placeholder="Enter your full name" required>
+        </div>
+
+        <div class="form-group">
+            <label>Age:</label>
+            <input type="number" name="age" placeholder="Enter your age" required>
+        </div>
+
+        <div class="form-group">
+            <label>Birthday:</label>
+            <input type="date" name="birthday" placeholder="Enter your birthday" required>
+        </div>
+   
+        <div class="form-group">
+            <label>Email:</label>
+            <input type="email" name="email" placeholder="Enter your email" required>
+        </div>
+
+        <div class="form-group">
+            <label>Username:</label>
+            <input type="text" name="username" placeholder="Enter your username" required>
+        </div>
+        
+        <div class="form-group">
+            <label>Password:</label>
+            <input type="password" name="password" placeholder="Enter your password" required>
+        </div>
+
+                <div class="form-group full-width">
+                <label> Gender</label>
+
+                <div class="radio-group">
+                    <label>
+                        <input type="radio" name="gender" value="Male" required>
+                        Male
+                    </label>
+
+                    <label>
+                        <input type="radio" name="gender" value="Female">
+                        Female
+                    </label>
+
+                    <label>
+                        <input type="radio" name="gender" value="Other">
+                        Other
+                    </label>
+                </div>
+            </div>
+    </div>    
+      
+   
+    <div class="section-title">
+            Contact Information 
+        </div>
+    
+    <div class="form-row">    
+        <div class="form-group">
+            <label>Contact Number:</label>
+            <input type="text" name="contactNumber" placeholder="Enter your contact number" required>
+        </div>
+
+        <div class="form-group">
+            <label>Full Address:</label>
+            <input type="text" name="fullAddress" placeholder="Enter your full address" required>
+        </div>
+
+        <div class="form-group">
+            <label>City/Municipality:</label>
+            <input type="text" name="city" placeholder="Enter your city or municipality" required>
+        </div>
+
+        <div class="form-group">
+            <label>Province:</label>
+            <input type="text" name="province" placeholder="Enter your province" required>
+        </div>
+
+        <div class="form-group">
+            <label>Postal/ZIP Code:</label>
+            <input type="text" name="postalCode" placeholder="Enter your postal or ZIP code" required>
+        </div>
+
+        <div class="form-group">
+            <label>Civil Status:</label>
+            <select name="civilStatus" required>
+                <option value="">Select Civil Status</option>
+                <option value="Single">Single</option>
+                <option value="Married">Married</option>
+                <option value="Widowed">Widowed</option>
+                <option value="Divorced">Divorced</option>
+                <option value="Separated">Separated</option>
+                <option value="Annulled">Annulled</option>
+            </select>
+        </div>
+    </div>
+
+    <div class="section-title">
+        Educational Information
+    </div>
+
+     <div class="form-row">
+        <div class="form-group">
+            <label>Educational Attainment:</label>
+            <select name="educationalAttainment" required>
+                <option value="">Select educational attainment</option>
+                <option value="Elementary Graduate">Elementary Graduate</option>
+                <option value="Junior High School Graduate">Junior High School Graduate</option>
+                <option value="Senior High School Graduate">Senior High School Graduate</option>
+                <option value="College Undergraduate">College Undergraduate</option>
+                <option value="College Graduate">College Graduate</option>
+                <option value="Master's Degree">Master's Degree</option>
+                <option value="Doctorate Degree">Doctorate Degree</option>
+            </select>
+        </div>
+
+        <div class="form-group">
+            <label>Course / Program:</label>
+            <select name="course" required>
+                <option value="">Select your course</option>
+                <option value="BS Criminology">BS Criminology</option>
+                <option value="BS Accountancy">BS Accountancy</option>
+                <option value="BS Tourism Management">BS Tourism Management</option>
+                <option value="Bachelor of Technical-Vocational Teacher Education">Bachelor of Technical-Vocational Teacher Education</option>
+                <option value="BS Psychology">BS Psychology</option>
+                <option value="BS Information Systems">BS Information Systems</option>
+                <option value="BS Computer Engineering">BS Computer Engineering</option>
+                <option value="BS Entrepreneurship">BS Entrepreneurship</option>
+            </select>
+        </div>
+        
+        <div class="form-group">
+            <label>Year Level:</label>
+            <select name="yearLevel" required>
+                    <option value="">Select year level</option>
+                    <option value="1st Year">1st Year</option>
+                    <option value="2nd Year">2nd Year</option>
+                    <option value="3rd Year">3rd Year</option>
+                    <option value="4th Year">4th Year</option>
+            </select>
+        </div>
+
+        <div class="form-group">
+            <label>School/University:</label>
+            <input type="text" name="school" placeholder="Enter your school or university" required>
+        </div>
+
+        <div class="form-group">
+            <label>Preferred Programming Language:</label>
+            <input type="text" name="preferredProgramming" placeholder="Enter your preferred programming language" required>
+        </div>
+    </div>
+
+    <div class="section-title">
+        Other Information
+    </div>
+
+    
+    <div class="form-group">
+        <label>Hobbies / Interests:</label>
+
+    <div class="checkbox-group">
+
+        <div class="checkbox-option">
+            <input type="checkbox" id="gaming" name="hobbies[]" value="Gaming">
+            <label for="gaming">Gaming</label>
+        </div>
+
+        <div class="checkbox-option">
+            <input type="checkbox" id="programming" name="hobbies[]" value="Programming">
+            <label for="programming">Programming</label>
+        </div>
+
+        <div class="checkbox-option">
+            <input type="checkbox" id="reading" name="hobbies" value="Reading">
+            <label for="reading">Reading</label>
+        </div>
+
+        <div class="checkbox-option">
+            <input type="checkbox" id="music" name="hobbies" value="Music">
+            <label for="music">Music</label>
+        </div>
+
+        <div class="checkbox-option">
+            <input type="checkbox" id="sports" name="hobbies" value="Sports">
+            <label for="sports">Sports</label>
+        </div>
+
+        <div class="checkbox-option">
+            <input type="checkbox" id="photography" name="hobbies" value="Photography">
+            <label for="photography">Photography</label>
+        </div>
+
+        <div class="checkbox-option">
+            <input type="checkbox" id="travel" name="hobbies" value="Travel">
+            <label for="travel">Travel</label>
+        </div>
+
+        <div class="checkbox-option">
+            <input type="checkbox" id="watching-movies" name="hobbies" value="Watching Movies">
+            <label for="watching-movies">Watching Movies</label>
+        </div>
+
+        </div>
+    </div>
+
+        <div class="form-group">
+            <label>Short Personal Introduction:</label>
+            <input type="text" name="introduction" placeholder="Tell us about yourself" required>
+        </div>
+    </div>
+
+        <div class="button-group">
+            <input class="register-btn" type="submit" value="Register">
+            <input class="reset-btn" type="reset" value="Reset">
+        </div>
+    </form>
+
+</div>
+
+</body>
+</html>
